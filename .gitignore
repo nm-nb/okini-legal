@@ -1,0 +1,5 @@
+tiktok_scope_description.txt
+plans/
+*.env
+*.key
+*.secret
